@@ -6,12 +6,12 @@ This repository is my personal Docker learning journey. I use it to practice Doc
 
 | Topic | Status |
 | --- | --- |
-| [Docker fundamentals](01-docker-fundamentals/README.md) | Planned |
-| [Docker images](02-docker-images/README.md) | Planned |
-| [Containers and Nginx](03-docker-containers/README.md) | Ready to practice |
-| [Volumes](04-docker-volumes/README.md) | Planned |
-| [Container networking](05-docker-networking/README.md) | Planned |
-| [Docker Compose](06-docker-compose/README.md) | Planned |
+| Docker fundamentals | Planned |
+| Docker images | Planned |
+| Containers and Nginx | Ready to practice |
+| Volumes | Planned |
+| Container networking | Planned |
+| Docker Compose | Planned |
 
 The status table describes my learning plan, not completed experience. A topic moves from planned to practiced only after I run and document the work.
 
