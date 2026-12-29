@@ -8,7 +8,7 @@ This repository is my personal Docker learning journey. I use it to practice Doc
 | --- | --- |
 | Docker fundamentals | Planned |
 | Docker images | Planned |
-| Containers and Nginx | Ready to practice |
+| Containers and Nginx | Practiced |
 | Volumes | Planned |
 | Container networking | Planned |
 | Docker Compose | Planned |

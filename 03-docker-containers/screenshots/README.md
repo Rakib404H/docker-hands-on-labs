@@ -1,11 +1,10 @@
 # Screenshots
 
-Add screenshots only after completing the corresponding Docker practice.
+This directory contains screenshots from the completed NGINX bind-mount lab.
 
-Use descriptive filenames, for example:
+Files:
 
-- `docker-nginx-running.png`
+- `nginx-terminal-workflow.png`
 - `nginx-browser-page.png`
-- `docker-nginx-inspect.png`
 
-Do not add screenshots from unrelated tutorials or label them as personal evidence unless they show your own work.
+The screenshots show the commands/output and browser result from my own practice session.
