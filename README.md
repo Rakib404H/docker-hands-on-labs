@@ -2,8 +2,6 @@
 
 This repository is my personal Docker learning journey. I use it to practice Docker concepts, document what I implement, and keep evidence of my hands-on work.
 
-I am currently learning Docker as a beginner and will add new topics as I practice them. The goal is to learn step by step rather than presenting myself as an experienced Docker engineer.
-
 ## Learning roadmap
 
 | Topic | Status |
