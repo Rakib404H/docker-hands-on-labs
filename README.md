@@ -17,22 +17,6 @@ I am currently learning Docker as a beginner and will add new topics as I practi
 
 The status table describes my learning plan, not completed experience. A topic moves from planned to practiced only after I run and document the work.
 
-## Getting started
-
-Install Docker Engine or Docker Desktop, then clone the repository:
-
-```bash
-git clone https://github.com/Rakib404H/docker-hands-on-labs.git
-cd docker-hands-on-labs
-```
-
-Confirm Docker is available:
-
-```bash
-docker --version
-docker run hello-world
-```
-
 ## Documentation approach
 
 For each practical topic, I aim to include:
